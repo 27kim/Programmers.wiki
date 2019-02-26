@@ -12,3 +12,10 @@
         String [] returnArr = list2.toArray(new String [list2.size()]);
 
 ```
+
+* Map에서 Iterator 사용하기
+```
+Map map = new HashMap();
+        
+Iterator it = map.keySet().iterator();
+```
